@@ -1,5 +1,7 @@
 # SHA-256
 
+![Badge](https://img.shields.io/badge/Human-Written-blue?logo=github)
+
 A C implementation of SHA-256 algorithm. 
 
 > **Not for production use**
